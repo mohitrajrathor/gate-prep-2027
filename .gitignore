@@ -1,0 +1,21 @@
+# Personal documents: never commit (contains your application details)
+forms/
+
+# Copyrighted books: keep locally, do not publish
+Books/*
+!Books/README.md
+
+# Raw downloads before sorting
+papers/_downloads/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Progress backups exported from the tracker (personal)
+gate-da-progress-*.json
